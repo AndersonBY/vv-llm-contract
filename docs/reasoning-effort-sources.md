@@ -183,6 +183,7 @@ The ordinary Chat Completion API applies `reasoning_effort` only while `thinking
 | `glm-5.2` | `none`, `high`, `max` | `minimal` → `none`, `low` → `high`, `medium` → `high`, `xhigh` → `max` | `zhipuai` | Ordinary API: none/minimal disable thinking; low/medium->high; xhigh->max. |
 | `glm-5.3` | `low`, `high`, `max` | — | `zhipuai` | Ordinary API rejects other values; Coding Plan accepts additional aliases via endpoint overrides. |
 | `glm-5.3-flash` | `low`, `high`, `max` | — | `zhipuai` | Ordinary API rejects other values; Coding Plan accepts additional aliases via endpoint overrides. |
+| `glm-5.4` | `low`, `high`, `max` | — | [BigModel migration guide](https://docs.bigmodel.cn/cn/guide/start/migrate-to-glm-new) | Thinking is always enabled. Default effort is max. |
 
 ### mistral
 

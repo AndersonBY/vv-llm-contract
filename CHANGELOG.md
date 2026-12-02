@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.11 - 2026-12-02
+
+- Add `glm-5.4` with a 1M-token context, 128K maximum output, text/image/video
+  input, text output, tools, JSON object mode, streaming, and always-on reasoning
+  with low/high/max effort. Advance the catalog revision to 29.
+
 ## 1.3.10 - 2026-11-20
 
 - Add `gemini-4-hydrogen` with a unified 1,048,576-token input/output limit,
