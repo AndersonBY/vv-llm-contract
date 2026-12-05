@@ -273,15 +273,16 @@ The ordinary Chat Completion API applies `reasoning_effort` only while `thinking
 
 | Model | Effective choices | Compatibility inputs | Evidence | Qualification |
 | --- | --- | --- | --- | --- |
-| `MiniMax-M2.1` | Unsupported (`[]`) | — | `minimax` | Reasoning effort is supported only by `MiniMax-M3.1-Flash`. |
+| `MiniMax-M2.1` | Unsupported (`[]`) | — | `minimax` | This model does not expose effort control. |
 | `MiniMax-M2.1-lightning` | Unknown | — | `minimax` | No verified model-specific effort values. |
-| `MiniMax-M2.1-highspeed` | Unsupported (`[]`) | — | `minimax` | Reasoning effort is supported only by `MiniMax-M3.1-Flash`. |
-| `MiniMax-M2.5` | Unsupported (`[]`) | — | `minimax` | Reasoning effort is supported only by `MiniMax-M3.1-Flash`. |
-| `MiniMax-M2.5-highspeed` | Unsupported (`[]`) | — | `minimax` | Reasoning effort is supported only by `MiniMax-M3.1-Flash`. |
-| `MiniMax-M2.7` | Unsupported (`[]`) | — | `minimax` | Reasoning effort is supported only by `MiniMax-M3.1-Flash`. |
-| `MiniMax-M3` | Unsupported (`[]`) | — | `minimax` | Reasoning effort is supported only by `MiniMax-M3.1-Flash`. |
+| `MiniMax-M2.1-highspeed` | Unsupported (`[]`) | — | `minimax` | This model does not expose effort control. |
+| `MiniMax-M2.5` | Unsupported (`[]`) | — | `minimax` | This model does not expose effort control. |
+| `MiniMax-M2.5-highspeed` | Unsupported (`[]`) | — | `minimax` | This model does not expose effort control. |
+| `MiniMax-M2.7` | Unsupported (`[]`) | — | `minimax` | This model does not expose effort control. |
+| `MiniMax-M3` | Unsupported (`[]`) | — | `minimax` | This model does not expose effort control. |
 | `MiniMax-M3.1-Flash` | `low`, `medium`, `high`, `xhigh`, `max` | — | `minimax` | Documented choices; thinking is always enabled and `none` is rejected. |
-| `MiniMax-M2.7-highspeed` | Unsupported (`[]`) | — | `minimax` | Reasoning effort is supported only by `MiniMax-M3.1-Flash`. |
+| `MiniMax-M4` | `low`, `medium`, `high`, `xhigh`, `max` | — | [MiniMax Chat Completions](https://platform.minimax.io/docs/api-reference/text-chat-openai) | Thinking is always enabled and defaults to `max`. |
+| `MiniMax-M2.7-highspeed` | Unsupported (`[]`) | — | `minimax` | This model does not expose effort control. |
 
 ### gemini
 

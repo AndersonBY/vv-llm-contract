@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.12 - 2026-12-05
+
+- Add `MiniMax-M4` with a 1,000,000-token context, 262,144-token output limit, text/image/video input, tool calling, streaming, and five reasoning effort levels. Advance the catalog revision to 30.
+
 ## 1.3.11 - 2026-12-02
 
 - Add `glm-5.4` with a 1M-token context, 128K maximum output, text/image/video
