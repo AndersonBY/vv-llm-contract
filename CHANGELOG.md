@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.13 - 2026-12-17
+
+- Add OpenAI `gpt-6.3-astra` with a 1,050,000-token context window, 128,000-token maximum output, text/image/audio input, text output, streaming, tools, JSON Schema structured outputs, and `low`/`medium`/`high`/`xhigh`/`max` reasoning efforts. Advance the catalog revision to 31.
+
 ## 1.3.12 - 2026-12-05
 
 - Add `MiniMax-M4` with a 1,000,000-token context, 262,144-token output limit, text/image/video input, tool calling, streaming, and five reasoning effort levels. Advance the catalog revision to 30.

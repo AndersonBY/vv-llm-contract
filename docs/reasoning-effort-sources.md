@@ -1,6 +1,6 @@
 # Reasoning effort catalog evidence
 
-Verified against official documentation on 2026-09-28; BigModel conditions rechecked on 2026-09-29; GPT-6.1 Sol checked on 2026-09-30; Qwen 3.8 Flash-Next checked on 2026-10-03; Gemini 3.7/3.8 Flash checked on 2026-10-07. Haiku 5.5 checked on 2026-10-08. Gemini 4 Argon checked on 2026-10-14. MiniMax M3.1 Flash checked on 2026-10-20. Kimi K3.1 Pro checked on 2026-10-24. GPT-6.1 Terra checked on 2026-11-10. Gemini 4 Carbon and Claude Fable 5.2 checked on 2026-11-11. GPT-6.2 Astra and Sol checked on 2026-11-18. Gemini 4 Neon checked on 2026-11-19. Gemini 4 Hydrogen checked on 2026-11-20. Catalog revision: 28.
+Verified against official documentation on 2026-09-28; BigModel conditions rechecked on 2026-09-29; GPT-6.1 Sol checked on 2026-09-30; Qwen 3.8 Flash-Next checked on 2026-10-03; Gemini 3.7/3.8 Flash checked on 2026-10-07. Haiku 5.5 checked on 2026-10-08. Gemini 4 Argon checked on 2026-10-14. MiniMax M3.1 Flash checked on 2026-10-20. Kimi K3.1 Pro checked on 2026-10-24. GPT-6.1 Terra checked on 2026-11-10. Gemini 4 Carbon and Claude Fable 5.2 checked on 2026-11-11. GPT-6.2 Astra and Sol checked on 2026-11-18. Gemini 4 Neon checked on 2026-11-19. Gemini 4 Hydrogen checked on 2026-11-20; GPT-6.3 Astra checked on 2026-12-17. Catalog revision: 31.
 
 The catalog contains 227 models: 60 with documented effort choices, 35 explicitly unsupported, and 132 without verified model-specific values. Unknown entries remain omitted/null; they are not guessed from a model name or from thinking support.
 
@@ -243,6 +243,7 @@ The ordinary Chat Completion API applies `reasoning_effort` only while `thinking
 | `gpt-6.1-terra` | `none`, `low`, `medium`, `high`, `xhigh`, `max` | — | [model reference](https://developers.openai.com/api/docs/models/gpt-6.1-terra) | Default effort is medium; tool calling requires the Responses API. |
 | `gpt-6.2-astra` | `low`, `medium`, `high`, `xhigh`, `max` | — | [model reference](https://developers.openai.com/api/docs/models/gpt-6.2-astra) | `none` is explicitly rejected; 1.05M context, 128K max output, text/image input, and Responses API tools. |
 | `gpt-6.2-sol` | `low`, `medium`, `high`, `xhigh`, `max` | — | [model reference](https://developers.openai.com/api/docs/models/gpt-6.2-sol) | `none` is explicitly rejected; 1.05M context, 128K max output, text/image input, and Responses API tools. |
+| `gpt-6.3-astra` | `low`, `medium`, `high`, `xhigh`, `max` | — | [model reference](https://developers.openai.com/api/docs/models/gpt-6.3-astra) | `none` is omitted and unsupported; 1.05M context, 128K max output, text/image/audio input, text output, streaming, tools, and structured outputs. |
 
 ### anthropic
 
