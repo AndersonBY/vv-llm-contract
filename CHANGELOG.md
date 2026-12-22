@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.14 - 2026-12-22
+
+- Add `qwen4-max` and `qwen4-35b-a3b` with a 1M-token context, text/image/video
+  input, streaming, parallel tool calls, and configurable reasoning. Max supports
+  JSON Schema and 35B supports JSON Object. Advance the catalog to revision 33.
+- Include revision 32 reasoning capabilities for OpenAI o1, o3-pro, and Codex models.
+
 ## 1.3.13 - 2026-12-17
 
 - Add OpenAI `gpt-6.3-astra` with a 1,050,000-token context window, 128,000-token maximum output, text/image/audio input, text output, streaming, tools, JSON Schema structured outputs, and `low`/`medium`/`high`/`xhigh`/`max` reasoning efforts. Advance the catalog revision to 31.

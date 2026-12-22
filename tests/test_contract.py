@@ -56,6 +56,24 @@ class ContractRepositoryTests(unittest.TestCase):
             with self.assertRaises(exceptions.ValidationError):
                 validator.validate({"reasoning_effort_aliases": invalid})
 
+    def test_qwen4_hosted_capabilities(self) -> None:
+        catalog = json.loads((ROOT / "catalog" / "default-chat-catalog.json").read_bytes())
+        models = catalog["backends"]["qwen"]["models"]
+        fixture = json.loads((ROOT / "fixtures" / "reasoning-effort.v1.json").read_bytes())
+        case = next(item for item in fixture["capability_cases"] if item["model"] == "qwen4-max")
+        for name, output in (("qwen4-max", "json_schema"), ("qwen4-35b-a3b", "json_object")):
+            with self.subTest(model=name):
+                model = models[name]
+                self.assertEqual(model["id"], name)
+                self.assertEqual(model["context_length"], 1_000_000)
+                self.assertEqual(model["max_output_tokens"], 131_072)
+                caps = model["capabilities"]
+                self.assertEqual(caps["input_modalities"], ["text", "image", "video"])
+                self.assertEqual(caps["structured_output"], output)
+                self.assertEqual(caps["thinking"], "configurable")
+                self.assertEqual(caps["reasoning_efforts"], case["reasoning_efforts"])
+                self.assertEqual(caps["reasoning_effort_aliases"], case["reasoning_effort_aliases"])
+
     def test_retry_fixture_is_a_single_source(self) -> None:
         retry = json.loads((ROOT / "fixtures" / "retry-after.v1.json").read_text(encoding="utf-8"))
         openai = json.loads((ROOT / "fixtures" / "openai-compatible.v2.json").read_text(encoding="utf-8"))
